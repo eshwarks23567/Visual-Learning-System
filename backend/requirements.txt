@@ -1,0 +1,32 @@
+# Core Dependencies
+fastapi==0.104.1
+uvicorn==0.24.0
+python-multipart==0.0.6
+
+# Document Processing
+PyPDF2==3.0.1
+python-docx==1.1.0
+markdown==3.5.1
+beautifulsoup4==4.12.2
+PyMuPDF>=1.23.0  # Better PDF extraction with layout preservation
+pdfplumber>=0.10.0  # Advanced table and structure extraction
+langchain-text-splitters>=0.0.1  # Advanced semantic text chunking
+pytesseract>=0.3.10  # OCR for image-based PDFs and slides
+pdf2image>=1.16.3  # Convert PDF pages to images for OCR
+
+# Embeddings & Vector Database
+sentence-transformers==2.2.2
+chromadb==0.4.18
+
+# LLM Integration (FREE providers only!)
+requests==2.31.0  # For Ollama and HuggingFace APIs
+
+# Visualization
+matplotlib==3.8.2
+pillow==10.1.0
+
+# Utilities
+numpy==1.24.3
+python-dotenv==1.0.0
+pydantic==2.5.2
+aiofiles==23.2.1
