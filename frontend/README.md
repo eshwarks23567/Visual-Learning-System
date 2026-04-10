@@ -4,13 +4,13 @@ A futuristic AI-powered learning assistant with animated UI components and real-
 
 ## Features
 
-- 🎨 **React Bits Animations**: Dynamic Squares background and DecryptedText header
-- 🌓 **Dark Mode Support**: Glassmorphic design with theme toggle
-- 💬 **Chat Interface**: Session management with history sidebar
-- 📊 **Visual Learning**: AI-generated diagrams and visualizations
-- 📄 **Document Upload**: PDF processing with summarization
-- 🎯 **Difficulty Levels**: Elementary to Expert explanations
-- ✨ **Smooth Animations**: Framer Motion powered transitions
+- **React Bits Animations**: Dynamic Squares background and DecryptedText header
+- **Dark Mode Support**: Glassmorphic design with theme toggle
+- **Chat Interface**: Session management with history sidebar
+- **Visual Learning**: AI-generated diagrams and visualizations
+- **Document Upload**: PDF processing with summarization
+- **Difficulty Levels**: Elementary to Expert explanations
+- **Smooth Animations**: Framer Motion powered transitions
 
 ## Tech Stack
 
@@ -99,4 +99,4 @@ This creates an optimized production build in the `build/` directory.
 
 ---
 
-Built with ❤️ using React Bits components and modern web technologies.
+Built with modern web technologies.

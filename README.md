@@ -1,4 +1,4 @@
-# Visual Learning Assistant 🎓✨
+# Visual Learning Assistant
 
 A modern AI-powered educational platform that transforms complex concepts into intuitive visual explanations. Built with React, TypeScript, Python FastAPI, and local LLM support.
 
@@ -7,28 +7,28 @@ A modern AI-powered educational platform that transforms complex concepts into i
 ![React](https://img.shields.io/badge/react-18.2-blue.svg)
 ![TypeScript](https://img.shields.io/badge/typescript-5.9-blue.svg)
 
-## ✨ Features
+## Features
 
-### 🎨 Modern UI/UX
+### Modern UI/UX
 - **Professional Landing Page**: Animated hero section with scroll-triggered reveals
 - **Dark/Light Mode**: Persistent theme switching with smooth transitions
 - **Responsive Design**: Works seamlessly on desktop, tablet, and mobile
 - **Split Text Animation**: Eye-catching word-by-word animations
 - **Smooth Scrolling**: Beautiful transitions between sections
 
-### 🧠 AI-Powered Learning
+### AI-Powered Learning
 - **Local LLM Support**: Runs 100% offline using Ollama with TinyLlama
 - **Visual Explanations**: AI-generated diagrams via Pollinations API
 - **Adaptive Difficulty**: Choose from elementary to expert levels
 - **RAG Pipeline**: Document upload and intelligent Q&A
 - **Conversation History**: Session management with localStorage
 
-### 🔒 Privacy & Security
+### Privacy & Security
 - **Local Processing**: All LLM queries run on your machine
 - **Content Filtering**: Built-in moderation for safe learning
 - **No Data Collection**: Your conversations stay private
 
-## 🚀 Quick Start
+## Quick Start
 
 ### Prerequisites
 - **Node.js** 16+ and npm
@@ -89,7 +89,7 @@ npm start
 
 
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 Visual-Learning-System/
@@ -115,7 +115,7 @@ Visual-Learning-System/
 └── README.md
 ```
 
-## 🛠️ Technology Stack
+## Technology Stack
 
 ### Frontend
 - **React 18.2** - UI framework
@@ -135,7 +135,7 @@ Visual-Learning-System/
 - **Pollinations AI** - Image generation
 - **PyPDF2, python-docx** - Document processing
 
-## 🎯 Key Features Explained
+## Key Features Explained
 
 ### 1. Local LLM with Ollama
 Runs completely offline using TinyLlama (637MB). Optional models:
@@ -164,7 +164,7 @@ Five difficulty levels:
 - **Graduate** - Advanced concepts
 - **Expert** - Research-level detail
 
-## 🔧 Configuration
+## Configuration
 
 ### Environment Variables (.env)
 
@@ -191,7 +191,7 @@ ollama pull phi3:mini
 ollama pull llama2
 ```
 
-## 🎨 Customization
+## Customization
 
 ### Theme Colors
 Edit `frontend/src/index.css` to customize OKLCH color values:
@@ -211,7 +211,7 @@ Modify `frontend/src/pages/HomePage.tsx` to update:
 - Features section
 - How it works steps
 
-## 📝 API Documentation
+## API Documentation
 
 Once the backend is running, visit http://localhost:8000/docs for interactive API documentation.
 
@@ -222,7 +222,7 @@ Once the backend is running, visit http://localhost:8000/docs for interactive AP
 - `POST /upload/document` - Add documents to knowledge base
 - `GET /visualization/{filename}` - Retrieve generated images
 
-## 🐛 Troubleshooting
+## Troubleshooting
 
 ### Port Already in Use
 ```bash
@@ -252,7 +252,7 @@ rm -r vector_db/
 # Will be recreated on next API call
 ```
 
-## 🤝 Contributing
+## Contributing
 
 Contributions are welcome! Please feel free to submit a Pull Request.
 
@@ -262,11 +262,11 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 4. Push to the branch (`git push origin feature/AmazingFeature`)
 5. Open a Pull Request
 
-## 📄 License
+## License
 
 This project is licensed under the MIT License - see the LICENSE file for details.
 
-## 🙏 Acknowledgments
+## Acknowledgments
 
 - [Ollama](https://ollama.ai) - Local LLM runtime
 - [Pollinations AI](https://pollinations.ai) - Image generation
@@ -275,11 +275,11 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 - [FastAPI](https://fastapi.tiangolo.com) - Backend framework
 - [ChromaDB](https://www.trychroma.com) - Vector database
 
-## 📧 Contact
+## Contact
 
 For questions or suggestions, please open an issue on GitHub.
 
 ---
 
-**Built with ❤️ for learners everywhere**
+**Built for learners everywhere**
 
